@@ -1,0 +1,8 @@
+PySide6
+requests
+faiss-cpu
+langchain-community
+langchain
+langchain-text-splitters
+pypdf
+nbformat
